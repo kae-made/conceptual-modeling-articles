@@ -1,5 +1,8 @@
 # Principal of Conceptual Modeling
-2026/11/15 - Version 3.8.0
+- 2026/11/15 
+- Version 3.8.0
+- License - https://github.com/kae-made/kae-made/blob/main/contents-license.md
+
 > [!IMPORTANT]
 > このドキュメントは、note.com のメンバーシップである、“[Ordo Forma Est](https://note.com/kae_made/membership)”のTOP記事、“[概念モデリングの形式の普遍性を問う ～ 問答、議論のとっかかりとして](https://note.com/kae_made/n/n1494f7d94a1a)”の”概念モデリングの体系”の部分を切り出し、更に、その後の考察も含め精緻化してきたものです。
 

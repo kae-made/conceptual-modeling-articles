@@ -2,7 +2,7 @@
 
 - Version: 0.12.0
 - Date: 2026/11/26
-
+- License - https://github.com/kae-made/kae-made/blob/main/contents-license.md
 
 本ドキュメントは、関係を実在の基底とする存在論とマルクス・ガブリエルの新実在論（Fields of Sense）を出発点とし、独立して並立する各「実質的意味の場（$\mathcal{C}_{\mathrm{SUB}}$）」を規定する商 2-圏（$\mathcal{C}_k \equiv CG/\mathcal{R}$）、各場の具象状態を表すインスタンス関手（$\mathcal{F}_k \in \mathrm{Valid}(\mathcal{C}_k)$）、動的計算プロセスを記述する対称モノイド圏（$\mathcal{DF}_k$）、すべての意味の場が共有する普遍基準圏である形式圏（$\mathcal{C}_{\mathrm{FORM}}$）、並立する場を結ぶ「意味の場としてのブリッジ」および境界条件を与える「アスペクト的意味の場（$\mathcal{M}_{\mathrm{Aspect}}$）」からなるブリッジ・アスペクト圏（$\mathfrak{B}$）、形式のみに対して一意に定義される普遍的実行セマンティクス（$\mathcal{E}_{\mathrm{exec}}$）、ならびに境界条件のもとで変換元の形式を変換先スキーマのインスタンス状態へと次元転換するグリーン関数同型の構造変換系（$\mathfrak{T}$）の統合アーキテクチャ
 
