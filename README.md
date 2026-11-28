@@ -70,7 +70,11 @@
   ウィトゲンシュタイン『論理哲学論考』風にまとめた原理原則
 - [Matematical formalization of Conceptual Modeling with Category Theory](./Conceptual-Modeling-Mathematics-Category-Theory.pdf)
 
+
   論文五部作の数学的形式の抜粋
+
+** 本セクションで紹介しているドキュメントは、予め、冒頭に記載のライセンスを読んでからご利用ください。AIへの入力など、利用した時点で、そのライセンスに承諾したものとさせていただきます。 ** 
+
 
 ----------------------------
 ### History
