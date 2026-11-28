@@ -1,7 +1,6 @@
-# 概念モデリングを習得しよう
-ベリサーブの [Hello, Quality World!](https://www.veriserve.co.jp/helloqualityworld/) で連載中の概念モデリングに関するコラム集のまとめサイトです。
-回数が多くなってきたので、リスト化しました。
-この一連のコラムと共に、[Knowledge & Experience](https://www.kae-made.jp) が公開している技術コンテンツも併せてご購読くださいませ。
+# 概念モデリングコンテンツリスト
+
+[Knowledge & Experience](https://www.kae-made.jp) が公開している技術コンテンツ群です。是非ご一読ください。
 
 - [Art of Conceptual Modeling](https://note.com/kae_made/m/m054c9f9f8b61)
   - 概念モデリングの技術教本集 
@@ -16,8 +15,13 @@
   - 旧：Azure の最新機能で IoT を改めてやってみる
 - [Ordo Forma Est - 存在論モデリングサロン](https://note.com/kae_made/membership)
   - 世界を記述する普遍的な記述形式を探求する知的探究の場です
+  - [概念モデリング体系に関する基礎論文集五部作](https://github.com/kae-made/conceptual-modeling-ordo-forma-est)
 
-## ベリサーブから公開中の”【連載】概念モデリングを習得しよう"
+## 概念モデリングを習得しよう
+ベリサーブの [Hello, Quality World!](https://www.veriserve.co.jp/helloqualityworld/) で連載中の概念モデリングに関するコラム集のまとめサイトです。
+回数が多くなってきたので、リスト化しました。
+
+### ベリサーブから公開中の”【連載】概念モデリングを習得しよう"
 生成系 AI でドキュメントのまとめや文章があっという間に生成されたりCopilot でコードが自動生成できたりという時代が来ました。しかし、AI に問いを発するにしても、得た答えを理解するにしても、また、生成されたコードに問題がないかを判断するためにも、人間側にも見合った知識と理解力がなければなりません。ソフトウェア・システム開発だけでなく、ビジネスの遂行、日常生活をハッピーに過ごすことにおいても、物事を適切に認識し記述できることが重要な基盤であることは間違いありません。
 
 技術者だけでなく、一般の人たちにも教養として習得していただけることを願っています。
@@ -57,6 +61,16 @@
 詳しくは、”[玉石混交コラム集](https://note.com/kae_made/m/m12bb08458a18)”を読んでみてください。
 
 一連の記事が、数学者、哲学者、AI 技術者の皆さんへの刺激になれば幸いです。
+
+## 生成系AIと共に
+以下のドキュメントと、[Art of Conceptual Modeling](https://note.com/kae_made/m/m054c9f9f8b61) をあらかじめ生成系AIにインプットして問答してみてください。
+
+- [Principal of Conceptual Modeling](./Conceptual-Modeling-Principle.pdf)
+
+  ウィトゲンシュタイン『論理哲学論考』風にまとめた原理原則
+- [Matematical formalization of Conceptual Modeling with Category Theory](./Conceptual-Modeling-Mathematics-Category-Theory.pdf)
+
+  論文五部作の数学的形式の抜粋
 
 ----------------------------
 ### History
