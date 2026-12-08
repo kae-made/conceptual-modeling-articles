@@ -1,4 +1,4 @@
-# 概念モデリングの数学的形式（Model圏統合版）
+# 概念モデリング（OFES）の数学的形式（Model圏統合版）
 
 - Version: 0.12.0
 - Date: 2026/11/26
@@ -328,6 +328,8 @@ $$f_{\mathrm{CF}} : \mathcal{S}_{\mathrm{CIM}} \times \bigotimes_{i=1}^{p} T_{\m
 ### (4) 網羅的・基本プロセス部品カタログ（①〜⑯）と New OAL 構文
 
 概念情報モデル（商 2-圏 $\mathcal{C}$）および状態モデルのプリミティブから、対称モノイド圏 $\mathcal{DF}$ のデータフローを構成する基本プロセス部品は、以下の **16種類の直交する幾何学的作用素（射）** として一意かつ網羅的に確定する。
+
+* ** 本パート抜粋、及び、詳細化したドキュメントを、[OFESデータフロー基本部品詳細](./OFES-Data-Flow-Basic-Process-Unit.pdf) で公開 **
 
 1. **実体の顕現（Create Object Instance）**:
 
