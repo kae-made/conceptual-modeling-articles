@@ -68,7 +68,7 @@
 - [Principal of Conceptual Modeling](./Conceptual-Modeling-Principle.pdf)
 
   ウィトゲンシュタイン『論理哲学論考』風にまとめた原理原則
-- [Matematical formalization of Conceptual Modeling with Category Theory](./Conceptual-Modeling-Mathematics-Category-Theory.pdf)
+- [Matematical formalization of Conceptual Modeling with Category Theory](./OFES-Mathematics-Category-Theory.pdf)
 
 
   論文五部作の数学的形式の抜粋
